@@ -1,0 +1,14 @@
+{
+  "tasks": [
+    {
+      "name": "cleanup_temp",
+      "type": "cleanup",
+      "target": "./tmp"
+    },
+    {
+      "name": "generate_report",
+      "type": "report",
+      "output": "./reports/daily-report.txt"
+    }
+  ]
+}
